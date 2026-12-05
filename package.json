@@ -1,8 +1,15 @@
 {
-    "scripts": {
-        "pullJSONtoLDB": "node ./tools/pullJSONtoLDB.mjs"
-    },
-    "devDependencies": {
-        "@foundryvtt/foundryvtt-cli": "^3.0.3"
-    }
+  "name": "pf2e-sf2e-extra-feat-slots",
+  "version": "0.0.0",
+  "description": "Dev tooling for the pf2e-sf2e-extra-feat-slots Foundry VTT module. The real version lives in module.json / the release tag.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "pack": "node tools/packs.mjs pack",
+    "unpack": "node tools/packs.mjs unpack"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.4"
+  }
 }

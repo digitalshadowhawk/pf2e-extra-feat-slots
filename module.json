@@ -2,11 +2,10 @@
   "id": "pf2e-sf2e-extra-feat-slots",
   "title": "PF2e/SF2e Extra Feat Slots",
   "description": "<p>A module that adds extra feat slot categories for things like Skill Paragon, Ancestry Paragon, or even Magaambyan branch benefit feats.</p>",
-  "version": "#{VERSION}#",
+  "version": "0.0.0",
   "compatibility": {
     "minimum": "13.351",
-    "verified": "14.360",
-    "maximum": "14"
+    "verified": "14.371"
   },
   "authors": [
     {
@@ -39,9 +38,7 @@
   "esmodules": [
     "scripts/module.js"
   ],
-  "scripts": [
-    "scripts/lib/lib.js"
-  ],
+  "scripts": [],
   "styles": [
     {
       "src": "styles/pf2e-sf2e-extra-feat-slots.css"
@@ -55,9 +52,9 @@
       "flags": {}
     }
   ],
-  "url": "#{URL}#",
-  "manifest": "#{MANIFEST}#",
-  "download": "#{DOWNLOAD}#",
+  "url": "https://github.com/digitalshadowhawk/pf2e-sf2e-extra-feat-slots",
+  "manifest": "https://github.com/digitalshadowhawk/pf2e-sf2e-extra-feat-slots/releases/latest/download/module.json",
+  "download": "https://github.com/digitalshadowhawk/pf2e-sf2e-extra-feat-slots/releases/latest/download/module.zip",
   "license": "LICENSE",
   "readme": "README.md",
   "packs": [

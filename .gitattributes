@@ -1,0 +1,30 @@
+# Normalize text files to LF in the repo regardless of contributor OS.
+* text=auto eol=lf
+
+# Plaintext pack source: always text/LF so diffs stay clean.
+packs/_source/**/*.json text eol=lf
+
+# Compiled LevelDB packs (everything under packs/ except _source). These are
+# gitignored, but if one is ever force-added, keep git from mangling it.
+# The [!_] pattern matters: a plain "packs/** binary" would also mark
+# packs/_source as binary and disable its diffs.
+packs/[!_]*/** binary
+
+# Binary assets
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.ico   binary
+*.svg   text eol=lf
+*.woff  binary
+*.woff2 binary
+*.ttf   binary
+*.otf   binary
+*.ogg   binary
+*.mp3   binary
+*.wav   binary
+*.webm  binary
+*.mp4   binary
+*.zip   binary

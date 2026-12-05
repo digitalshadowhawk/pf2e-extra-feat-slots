@@ -1,2 +1,25 @@
+# --- Standard (identical in every module repo) ---
+
+# Node
 node_modules/
-packs/
+
+# Compiled compendium packs (LevelDB) are build output.
+# Original is packs/_source/<pack>/*.json; run `npm run pack` to rebuild.
+/packs/*/
+!/packs/_source/
+
+# Release build output
+/module.zip
+/module.tmp.json
+
+# Foundry lock files
+*.lock
+
+# Editors / OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# --- Repo-specific (add below this line) ---
